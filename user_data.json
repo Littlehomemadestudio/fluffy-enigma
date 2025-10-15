@@ -1,0 +1,37 @@
+{
+  "current_page": 416,
+  "current_surah": 3,
+  "current_ayah": 1,
+  "streak": 1,
+  "points": 2250,
+  "last_read_date": "2025-10-15",
+  "bookmarks": [
+    "Page 100"
+  ],
+  "notes": {},
+  "achievements": [
+    "points_1000",
+    "first_page"
+  ],
+  "dark_mode": true,
+  "font_size": 16,
+  "show_arabic": true,
+  "show_translation": true,
+  "reading_history": {},
+  "user_profile": {
+    "username": "User",
+    "bio": "Quran reader",
+    "join_date": "2025-10-13",
+    "total_pages_read": 1,
+    "total_reading_time": 0,
+    "achievements": [],
+    "level": 1,
+    "experience": 0
+  },
+  "online_sync_enabled": false,
+  "user_id": null,
+  "unlocked_backgrounds": [
+    "default"
+  ],
+  "current_background": "default"
+}

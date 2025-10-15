@@ -1,0 +1,17 @@
+# Quran Reader Pro - Requirements
+# Core GUI framework
+tkinter  # Built into Python
+
+# Image processing for Quran pages
+Pillow>=9.0.0
+numpy>=1.21.0
+
+# Database
+# sqlite3 is built into Python
+
+# Additional utilities
+typing-extensions>=4.0.0
+
+# Optional: Arabic text processing (for text mode)
+# arabic-reshaper>=2.1.0
+# python-bidi>=0.4.2
